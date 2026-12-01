@@ -1,0 +1,29 @@
+NOVA LABS - ENGINEERING TEAM HANDBOOK
+Version 3.2
+
+1. About the Team
+Nova Labs builds productivity software for small and medium businesses. The engineering team has 14 members split into three squads: Platform, Web, and Data. Each squad has a tech lead who reports to the Head of Engineering, Priya Sharma.
+
+2. Working Hours and Leave Policy
+Core working hours are 10:00 AM to 4:00 PM IST, Monday to Friday. Outside core hours, team members may work flexibly. Every full-time employee receives 24 days of paid leave per year, plus 10 public holidays. Leave requests of more than 3 consecutive days must be submitted in the HR portal at least 2 weeks in advance and approved by the tech lead. Sick leave does not require advance notice, but a medical certificate is required for absences longer than 2 days. Unused paid leave (up to 10 days) can be carried over to the next year.
+
+3. Sprint Process
+We work in two-week sprints. Sprint planning happens on Monday morning of the first week and lasts at most 2 hours. Daily stand-ups are at 10:15 AM and are limited to 15 minutes. Each sprint ends with a sprint review on Friday afternoon of the second week, followed by a 45-minute retrospective. Story points use the Fibonacci scale (1, 2, 3, 5, 8, 13). Any story estimated at 13 points must be split before it can enter a sprint.
+
+4. Code Review Guidelines
+Every pull request needs at least one approval from a squad member and must pass all CI checks before merging. Pull requests should stay under 400 changed lines where possible. Reviewers should respond within one working day. Authors must include a short description, testing notes, and screenshots for any UI change. Use "Request changes" only for bugs, security issues, or violations of the style guide; everything else should be a suggestion.
+
+5. Deployment Checklist
+Production deployments happen on Tuesdays and Thursdays between 11:00 AM and 3:00 PM. No deployments are allowed on Fridays or the day before a public holiday. Before deploying: (1) confirm all tests pass on the main branch, (2) run database migrations on staging first, (3) update the changelog, (4) notify the #releases channel, and (5) make sure an on-call engineer is available for two hours after the release. If error rates rise above 2 percent after a deploy, roll back immediately and open an incident ticket.
+
+6. Incident Response
+Incidents are classified as SEV-1 (full outage), SEV-2 (major feature broken), or SEV-3 (minor issue). SEV-1 incidents must be acknowledged within 15 minutes and require a written post-mortem within 3 working days. The on-call rotation changes every Monday at 10:00 AM. On-call engineers receive an allowance of Rs. 2,000 per week.
+
+7. Learning and Development
+Each engineer has an annual learning budget of Rs. 40,000 for courses, books, and conferences. Requests are approved by the tech lead. Every Friday from 4:00 PM to 6:00 PM is reserved as "Learning Hour" for self-study or internal tech talks.
+
+8. Security Rules
+Never commit API keys, passwords, or customer data to Git. Secrets are stored in the company vault and loaded through environment variables. Laptops must use full-disk encryption and lock automatically after 5 minutes. Report any suspected phishing email to security@novalabs.example within one hour.
+
+9. Onboarding
+New joiners complete a two-week onboarding plan: week 1 covers environment setup, architecture walkthroughs, and pairing with a buddy; week 2 includes shipping a small bug fix to production. The buddy checks in daily during the first two weeks.

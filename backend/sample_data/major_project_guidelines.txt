@@ -1,0 +1,28 @@
+DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING
+MAJOR PROJECT GUIDELINES - FINAL YEAR B.TECH
+
+1. Team Formation
+Projects are done in teams of 3 or 4 students. Each team is assigned an internal guide from the faculty. Team changes are not permitted after the first review.
+
+2. Timeline and Reviews
+The project is evaluated through three reviews and a final viva.
+- Review 1 (Week 4): Problem statement, literature survey of at least 10 papers, and proposed architecture. Weightage: 15 percent.
+- Review 2 (Week 9): Module design, database design, and at least 50 percent implementation with a working demo. Weightage: 25 percent.
+- Review 3 (Week 13): Complete implementation, testing results, and draft report. Weightage: 25 percent.
+- Final Viva (Week 15): Live demonstration, presentation, and questions from the external examiner. Weightage: 35 percent.
+Missing a review without a valid reason results in zero marks for that review.
+
+3. Project Report Format
+The report must be 50 to 80 pages, typed in Times New Roman, font size 12 for body text and 14 for headings, with 1.5 line spacing and 1-inch margins on all sides. Chapters: Introduction, Literature Survey, System Analysis, System Design, Implementation, Testing, Results and Discussion, Conclusion and Future Scope, References. References must follow the IEEE citation style. The report must include a plagiarism certificate with a similarity index below 15 percent.
+
+4. Presentation Guidelines
+Each review presentation is limited to 15 minutes followed by 5 minutes of questions. Slides should not exceed 15. Every team member must present at least one section. The final viva requires a live demo; recorded videos are only accepted as backup.
+
+5. Submission
+Submit the final report (two hard copies, spiral bound) and a soft copy (PDF) along with the complete source code on a USB drive or GitHub link to the department office by the Monday of Week 14. Late submissions lose 5 percent of marks per day.
+
+6. Evaluation Criteria
+Innovation and problem relevance: 20 percent. Technical complexity and implementation quality: 30 percent. Testing and results: 15 percent. Report quality: 15 percent. Presentation and viva: 20 percent.
+
+7. Publication
+Teams are encouraged to publish a paper based on their project in a conference or journal. A paper accepted in a Scopus-indexed venue earns 5 bonus marks.
